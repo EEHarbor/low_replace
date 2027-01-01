@@ -54,7 +54,7 @@ class Low_replace extends Pi
     public function __construct()
     {
         parent::__construct();
-        return $this->text();
+        $this->text();
     }
 
     /**
